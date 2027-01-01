@@ -1,5 +1,5 @@
 # yes-tood
-
+### No `useState` only `ｙｅｓＴｏｏｄ`
 A small TypeScript package that exports React's `useState` hook as `yesTood`.
 
 ## Requirements
