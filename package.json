@@ -1,16 +1,23 @@
 {
-  "name": "yes-tood",
+  "name": "@kizuna-inc/yes-tood",
   "version": "1.0.0",
   "description": "",
   "main": "dist/main.js",
   "scripts": {
     "build": "tsc --build"
   },
-  "bin": {
-    "d-tools": "./dist/cli.js"
+  "publishConfig": {
+    "access": "public"
   },
-  "keywords": [],
-  "author": "",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kizuna-inc/yesTood"
+  },
+  "keywords": [
+    "alias",
+    "react"
+  ],
+  "author": "kizuna-inc",
   "license": "MIT",
   "devEngines": {
     "packageManager": {
